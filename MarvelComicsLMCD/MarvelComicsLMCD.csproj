@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>Service de marvel</Title>
+    <Authors>$(AssemblyName);comics;atleti</Authors>
+    <Description>Servicio para traer comics de una api</Description>
+    <PackageIcon>atleti.jpg</PackageIcon>
+    <PackageTags>comics;atleti</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="atleti.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\..\Downloads\atleti.jpg">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>
